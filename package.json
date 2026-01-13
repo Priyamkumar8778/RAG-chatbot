@@ -1,0 +1,21 @@
+{
+  "name": "rag-system",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "index": "node index.js",
+    "chat": "node chat.js"
+  },
+  "dependencies": {
+    "@langchain/pinecone": "^0.0.3",
+    "@langchain/core": "^0.2.15",
+    "@pinecone-database/pinecone": "^2.0.1",
+    "@langchain/community": "^0.2.12",
+    "@google/genai": "^0.3.0",
+    "@langchain/google-genai": "^0.0.12",
+    "@langchain/textsplitters": "^0.0.3",
+    "dotenv": "^16.4.5",
+    "pdf-parse": "^1.1.1",
+    "readline-sync": "^1.4.10"
+  }
+}
